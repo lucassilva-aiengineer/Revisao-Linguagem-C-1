@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <string.h> 
 
 
 // Projeto 1
@@ -38,9 +39,35 @@ void teste1(){
 
 }
 
-int gerarEstoque(){
+void gerarEstoque(){
+
+
+    int quantidadeAlunos = 10;
+    int memoriaUtilizada = sizeof(quantidadeAlunos); 
+
+    Produto produtos[memoriaUtilizada];
+    
+    strcpy(produtos[0].nome, "Arroz Cristal");
+    produtos[0].custo = 18.90; 
+    produtos[0].quantidade = 100; 
+    strcpy(produtos[0].marca, "Cristal Alimentos");
+
+
+    // Acessando os valores 
+
+    printf("Nome: %s\n", produtos[0].nome);
+    printf("Custo: %f\n", produtos[0].custo);
+    printf("Quantidade: %d\n", produtos[0].quantidade); 
+    printf("Marca: %s\n", produtos[0].marca); 
 
 }   
+
+
+void estoqueDinamico(){
+
+    // Criando um estoque dinâmico 
+
+}
 
 int main(){
 
